@@ -1,3 +1,4 @@
+
 # 🚲 Adventure Works Cycles — Sales, Returns & Profitability Analytics (Power BI)
 
 ## 📌 Project Overview
@@ -11,13 +12,13 @@ An interactive Power BI reporting solution for **Adventure Works Cycles** design
 ## 🖼️ Visual Preview
 
 ### Executive Summary
-![Executive Summary](images/executive-summary.jpg)
+![Executive Summary](Summary%20Exc.png)
 
 ### Product Details & Price Sensitivity
-![Product Details](images/product-details.png)
+![Product Details](Product%20Details.png)
 
 ### Data Model
-![Data Model](images/Model View.png)
+![Data Model](Model%20View.png)
 
 ## 🛠️ Tools & Techniques
 * **Power BI Desktop**
