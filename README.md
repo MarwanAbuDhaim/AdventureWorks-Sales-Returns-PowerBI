@@ -17,7 +17,7 @@ An interactive Power BI reporting solution for **Adventure Works Cycles** design
 ![Product Details](images/product-details.png)
 
 ### Data Model
-![Data Model](images/data-model.png)
+![Data Model](images/Model View.png)
 
 ## 🛠️ Tools & Techniques
 * **Power BI Desktop**
